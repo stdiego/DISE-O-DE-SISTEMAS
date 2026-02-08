@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ingeniería y Modelado de Sistemas de Información. Transformación Digital de Procesos Académicos mediante Diseño Orientado a Objetos.">
+    <title>Sistemas | Transformación Digital y Diseño Arquitectónico</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="side-nav">
+        <div class="nav-line active" data-target="hero"></div>
+        <div class="nav-line" data-target="analysis"></div>
+        <div class="nav-line" data-target="architecture"></div>
+        <div class="nav-line" data-target="ux"></div>
+        <div class="nav-line" data-target="uml"></div>
+    </nav>
+
+    <!-- Project Hero -->
+    <header class="hero" id="hero">
+        <div class="container">
+            <span class="section-label">Digital Transformation Case Study</span>
+            <h1 class="hero-title">Ingeniería de <br>Diseño de Sistemas</h1>
+            <p style="font-size: 1.5rem; color: var(--text-light); max-width: 700px;">
+                Modelado integral para la transición de estructuras de datos manuales hacia arquitecturas de información
+                escalables y orientadas a objetos.
+            </p>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Case Introduction & Analysis -->
+        <section id="analysis" class="section">
+            <div class="container fade-up">
+                <span class="section-label">01. Diagnóstico y Requisitos</span>
+                <h2>Estrategia de Automatización</h2>
+                <p>El proyecto aborda la modernización de una institución académica que opera mediante flujos de trabajo
+                    fragmentados en hojas de cálculo (Excel). Nuestra misión fue modelar un sistema unificado que
+                    integre roles administrativos, académicos y financieros.</p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Identificación de Stakeholders</h3>
+                        <p>Análisis exhaustivo de los actores clave que interactúan con el ecosistema digital:</p>
+                        <div>
+                            <span class="profile-tag">Directora General</span>
+                            <span class="profile-tag">Contaduría</span>
+                            <span class="profile-tag">Cuerpo Docente</span>
+                            <span class="profile-tag">Estudiantes</span>
+                            <span class="profile-tag">Acudientes</span>
+                            <span class="profile-tag">Mantenimiento</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Definición de Requisitos</h3>
+                        <p>Los requisitos funcionales se establecieron mediante casos de uso críticos para el
+                            funcionamiento continuo, asegurando que cada proceso manual tenga una contraparte digital
+                            optimizada.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organizational Hierarchy -->
+        <section id="architecture" class="section" style="background-color: #fffaf5;">
+            <div class="container fade-up">
+                <span class="section-label">02. Modelado de Contexto</span>
+                <h2>Arquitectura Organizacional</h2>
+                <p>El sistema se ha estructurado siguiendo la jerarquía administrativa real, permitiendo una herencia de
+                    permisos y responsabilidades lógica dentro del software.</p>
+
+                <div class="diagram-box">
+                    <h4>Mapa de Interacción de Roles</h4>
+                    <svg viewBox="0 0 1000 400" style="width: 100%; height: auto;">
+                        <!-- Director -->
+                        <rect x="425" y="20" width="150" height="60" rx="10" fill="#d35400" />
+                        <text x="500" y="55" text-anchor="middle" fill="white" font-weight="bold">Director
+                            General</text>
+
+                        <!-- Connectors -->
+                        <path d="M500 80 L500 120" stroke="#f39c12" stroke-width="2" />
+                        <path d="M200 120 L800 120" stroke="#f39c12" stroke-width="2" />
+                        <path d="M200 120 L200 150" stroke="#f39c12" stroke-width="2" />
+                        <path d="M500 120 L500 150" stroke="#f39c12" stroke-width="2" />
+                        <path d="M800 120 L800 150" stroke="#f39c12" stroke-width="2" />
+
+                        <!-- Mid Levels -->
+                        <rect x="125" y="150" width="150" height="50" rx="5" fill="#f39c12" />
+                        <text x="200" y="180" text-anchor="middle" fill="white">Académico</text>
+
+                        <rect x="425" y="150" width="150" height="50" rx="5" fill="#f39c12" />
+                        <text x="500" y="180" text-anchor="middle" fill="white">Administrativo</text>
+
+                        <rect x="725" y="150" width="150" height="50" rx="5" fill="#f39c12" />
+                        <text x="800" y="180" text-anchor="middle" fill="white">Operativo</text>
+
+                        <!-- Feedback Loops -->
+                        <circle cx="500" cy="50" r="120" stroke="rgba(211,84,0,0.05)" fill="none" stroke-width="2"
+                            stroke-dasharray="10" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- UI/UX Strategy -->
+        <section id="ux" class="section">
+            <div class="container fade-up">
+                <span class="section-label">03. Interfaz Centrada en el Usuario</span>
+                <h2>Estrategia de Multi-Perfil</h2>
+                <p>Diseñamos más de 10 interfaces personalizadas. Cada una responde a flujos de trabajo específicos,
+                    desde la gestión de extractos financieros hasta la consulta de notas académicas.</p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h4 style="margin-bottom: 1rem;">Criterios de Diseño</h4>
+                        <ul style="list-style: none; font-size: 0.95rem;">
+                            <li>• <strong>Tipografía:</strong> Estilo Helvetica/Arial para legibilidad máxima.</li>
+                            <li>• <strong>Navegación:</strong> Sistema modular de 4 botones (Inicio, Siguiente,
+                                Anterior, Salir).</li>
+                            <li>• <strong>Validación:</strong> Campos obligatorios (*) y máscaras de entrada numérica
+                                para IDs.</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4 style="margin-bottom: 1rem;">Módulos Transversales</h4>
+                        <p>Desarrollamos interfaces de <strong>Ayuda Multimedia</strong> integrando videos instructivos
+                            para reducir la curva de aprendizaje del nuevo sistema digital.</p>
+                    </div>
+                </div>
+
+                <div class="matrix-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Módulo</th>
+                                <th>Usuario Principal</th>
+                                <th>Funcionalidad Crítica</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Control Académico</td>
+                                <td>Docente / Estudiante</td>
+                                <td>Registro de notas y consulta de calificaciones.</td>
+                            </tr>
+                            <tr>
+                                <td>Gestión Financiera</td>
+                                <td>Contaduría</td>
+                                <td>Validación de pagos y generación de informes de costos.</td>
+                            </tr>
+                            <tr>
+                                <td>Administración Central</td>
+                                <td>Director / Secretaria</td>
+                                <td>Supervisión de toda la estructura y gestión de cupos.</td>
+                            </tr>
+                            <tr>
+                                <td>Soporte Físico</td>
+                                <td>Personal Mantenimiento</td>
+                                <td>Reporte de inventario y materia prima.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- OO Modeling & UML -->
+        <section id="uml" class="section" style="background-color: #fdf2e9;">
+            <div class="container fade-up">
+                <span class="section-label">04. Diseño Orientado a Objetos</span>
+                <h2>Modelado Técnico y Patrones</h2>
+                <p>La fundamentación técnica se basa en el **Diseño Orientado a Objetos y Componentes**, asegurando que
+                    el sistema sea modular, mantenible y extensible.</p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Modelado de Clases</h3>
+                        <p>Definición de atributos y métodos para cada entidad. La clase **"Datos de Usuario"** sirve
+                            como base común, extendiéndose mediante polimorfismo para roles especializados.</p>
+                        <div class="info-block"
+                            style="font-family: monospace; font-size: 0.85rem; color: var(--sienna);">
+                            class Persona { <br>
+                            &nbsp;&nbsp;string Nombres; <br>
+                            &nbsp;&nbsp;string Documento; <br>
+                            &nbsp;&nbsp;Date FechaNacimiento; <br>
+                            }
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Patrones Arquitectónicos</h3>
+                        <p>Implementación de patrones de diseño de interfaz para separar el contenido de la lógica de
+                            navegación, permitiendo actualizaciones en la UI sin afectar el motor del sistema.</p>
+                    </div>
+                </div>
+
+                <div class="detail-block">
+                    <h4>Análisis de Componentes</h4>
+                    <p>Cada fragmento del sistema fue analizado en su contenido de pantalla, definiendo exactamente qué
+                        datos se capturan y cómo se validan antes de la persistencia en la base de datos centralizada.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Ingeniería de Diseño de Sistemas de Información</p>
+            <p style="font-size: 0.8rem; opacity: 0.7;">Arquitecturas de Software y Transformación Digital</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal elements on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+
+                    // Update side nav
+                    document.querySelectorAll('.nav-line').forEach(line => {
+                        line.classList.remove('active');
+                        if (line.dataset.target === entry.target.id) {
+                            line.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.fade-up, section').forEach(el => observer.observe(el));
+
+        // Smooth scroll
+        document.querySelectorAll('.nav-line').forEach(line => {
+            line.addEventListener('click', () => {
+                document.getElementById(line.dataset.target).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
